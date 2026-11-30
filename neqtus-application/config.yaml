@@ -1,6 +1,6 @@
 name: Neqtus Application
 version: "0.0.1"
-slug: neqtus_application
+slug: neqtus-application
 description: Neqtus Application
 url: "https://www.neqtus.pl/"
 init: false
