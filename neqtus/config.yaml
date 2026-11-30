@@ -1,0 +1,22 @@
+name: Neqtus Application
+version: "0.0.1"
+slug: neqtus_application
+description: Neqtus Application
+url: "https://www.neqtus.pl/"
+init: false
+watchdog: http://[HOST]:[PORT:80]/api/health
+map:
+  - share:rw
+arch:
+  - aarch64
+  - amd64
+discovery:
+  - neqtus
+image: registry.neqtus.pl/public/neqtus-application
+ingress: true
+ingress_port: 80
+uart: true
+usb: true
+homeassistant_api: true
+panel_icon: mdi:home-battery-outline
+panel_title: Neqtus
